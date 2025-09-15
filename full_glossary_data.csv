@@ -1,0 +1,29 @@
+parent_category,category,term,description,synonyms,related_terms,labels_str
+Cross-Domain Governance,,Data Sharing Policy,"Rules governing how diagnostic data can be shared across domains.",SharingRules,,role=policy | domain=all
+Cross-Domain Governance,,Consent Status,"Indicates if the patient consent for data sharing has been granted or denied.",PatientConsent,,role=policy | domain=all
+Cross-Domain Governance,,Data Owner,"The individual or department that has accountability and authority over a dataset.",DatasetOwner,,role=governance | domain=all
+Cross-Domain Governance,,Data Steward,"Person or role responsible for ensuring data quality, compliance, and governance for a specific dataset or domain.",Steward,"Data Owner","role=governance | domain=all"
+Cross-Domain Governance,,Data Compliance,"Defines how long datasets must be retained before archival or deletion.",DataRetention,,role=policy | domain=all
+Clinical,Lab Test,Test_ID,"Unique identifier for a lab test.",TestID,Test Name,domain=lab
+Clinical,Lab Test,Result_Value,"Value recorded for the test. A classified term- [PHI].",TestResult,,domain=lab
+Clinical,Lab Test,Date_Performed,"Date when the test was performed.",TestDate,,domain=lab
+Clinical,Cardiology,ECG_ID,"Unique identifier for ECG recording.",ECGNumber,,domain=cardiology
+Clinical,Cardiology,Heart Rate,"Recorded heart rate for patient.",HR,,domain=cardiology
+Clinical,Ophthalmology,Eye Test_ID,"Unique ID for ophthalmology test.",EyeTestNumber,,domain=ophthalmology
+Clinical,Ophthalmology,Vision Acuity,"Patient vision measurement.",VA,,domain=ophthalmology
+,,Glosssary,"Establishes a single source of truth for business terms. All tags, policies,and classification rules are anchored to glossary terms, reducing ambiguity and ensuring consistent governance across domains.",,,
+,Patient Record,Patient_Discharge_Status,"Status of patient discharge from hospital.",DischargeStatus,,domain=patient
+,Patient Record,patient_id,"A unique system-generated identifier assigned to each patient for record management and reference.",Patient Admission Number;Patient Identifier,Medical Record Number,role=policy | domain=all
+,Patient Record,first_name,"The given name of the patient as recorded in official documents.",Given Name;Forename,,role=policy|domain=all
+,Patient Record,last_name,"The family name or surname of the patient as recorded in official documents.",Surname;Family Name,,role=policy|domain=all
+,Patient Record,date_of_birth,"The calendar date on which the patient was born, recorded in YYYY-MM-DD format where possible.",DOB;Birth Date,Birth Year,role=policy | domain=all
+,Patient Record,gender,"The gender identity of the patient as recorded in the system.",Sex;Gender Identity,,role=policy|domain=all
+,Patient Record,phone,"The primary telephone or mobile number used to contact the patient.",Telephone;Mobile Number,Contact Information,role=policy|domain=all
+,Patient Record,email,"The electronic mail address used for communication with the patient.",E-mail Address;Electronic Mail,Contact Information,role=policy | domain=all
+,Patient Record,address,"The official residential or correspondence address of the patient.",Home Address;Mailing Address,Location,role=policy|domain=all
+,Patient Record,ssn,"The government-issued Social Security Number (SSN) uniquely identifying the patient for legal and administrative purposes.",Social Security;National Identifier,Government ID,role=policy|domain=all
+Clinical,Lab Test,Specimen Collection,"The process of collecting biological material for laboratory testing.","Sample Acquisition;Specimen Gathering","Specimen Accessioning","role=lab|domain=diagnostics|PII=false|PHI=false"
+Clinical,Lab Test,accession_number,"A unique identifier assigned to each specimen received by a laboratory for tracking and result reporting purposes.","Specimen ID;Lab Accession Number;Sample Number","Specimen Collection Number","role=identifier|domain=diagnostics|PII=false|PHI=true"
+Clinical,Lab Test,cbc_panel,"A group of blood tests that evaluate overall health and detect a wide range of disorders, including anemia, infection, and leukemia.","Complete Blood Count Panel;CBC","hemoglobin","role=ordering|domain=diagnostics|PII=false|PHI=true"
+Clinical,Lab Test,hemoglobin,"Measures the amount of hemoglobin, the molecule that carries oxygen in red blood cells.","Hgb;Hemoglobin Value","cbc_panel;hematocrit","role=result|domain=diagnostics|PII=false|PHI=true"
+

@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+*vnv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*log
+#clean repo
+*clean-repo/
+
+#ssh
+*ssh*.venv/
